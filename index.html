@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Extrator de Dados</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="container">
+        <h1>Extrator de Dados</h1>
+        <p class="subtitle">Insira o texto no formato <strong>email:senha</strong> para extrair as informações.</p>
+
+        <div class="input-group">
+            <input type="text" id="main-input" placeholder="exemplo@email.com:123456">
+            <button id="extract-button">Extrair</button>
+        </div>
+
+        <div class="results-grid">
+            <!-- E-mail:Senha Completo -->
+            <div class="result-item">
+                <label for="full-output">E-mail:Senha</label>
+                <div class="output-group">
+                    <input type="text" id="full-output" readonly>
+                    <button class="copy-button" data-target="full-output">Copiar</button>
+                </div>
+            </div>
+            
+            <!-- Email -->
+            <div class="result-item">
+                <label for="email-output">E-mail</label>
+                <div class="output-group">
+                    <input type="text" id="email-output" readonly>
+                    <button class="copy-button" data-target="email-output">Copiar</button>
+                </div>
+            </div>
+
+            <!-- Senha -->
+            <div class="result-item">
+                <label for="password-output">Senha do e-mail</label>
+                <div class="output-group">
+                    <input type="text" id="password-output" readonly>
+                    <button class="copy-button" data-target="password-output">Copiar</button>
+                </div>
+            </div>
+
+            <!-- Corpo do Email (Usuário) -->
+            <div class="result-item">
+                <label for="username-output">Corpo de e-mail (usuário)</label>
+                <div class="output-group">
+                    <input type="text" id="username-output" readonly>
+                    <button class="copy-button" data-target="username-output">Copiar</button>
+                </div>
+            </div>
+
+            <!-- Provedor -->
+            <div class="result-item">
+                <label for="provider-output">Provedor de e-mail</label>
+                <div class="output-group">
+                    <input type="text" id="provider-output" readonly>
+                    <button class="copy-button" data-target="provider-output">Copiar</button>
+                </div>
+            </div>
+        </div>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
